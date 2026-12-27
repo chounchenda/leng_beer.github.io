@@ -120,6 +120,43 @@ select{background:#40202c;color:var(--cream);border:1px solid var(--line);border
 </head>
 <body>
 
+<!--
+Project structure reference: TienLen-Online
+
+TienLen-Online/
+├── frontend/
+│   ├── pages/
+│   │   ├── Home
+│   │   ├── CreateRoom
+│   │   ├── JoinRoom
+│   │   ├── GameLobby
+│   │   └── GameTable
+│   ├── components/
+│   │   ├── PlayerCard
+│   │   ├── PlayingCards
+│   │   ├── RoomInfo
+│   │   └── GameControls
+├── backend/
+│   ├── room/
+│   │   ├── CreateRoom
+│   │   ├── JoinRoom
+│   │   └── ValidatePassword
+│   ├── game/
+│   │   ├── Deck
+│   │   ├── Shuffle
+│   │   ├── DealCards
+│   │   ├── ValidateCombination
+│   │   ├── CheckWinner
+│   │   └── GameTurn
+│   └── websocket/
+│       ├── PlayerConnection
+│       └── GameSynchronization
+└── database/
+    ├── Users
+    ├── Rooms
+    └── GameHistory
+-->
+
 <main id="lobby" class="view on">
   <div class="fan" id="fan"></div>
   <h1 class="logo">Tiến <span>Lên</span></h1>
